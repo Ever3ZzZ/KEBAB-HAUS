@@ -205,7 +205,7 @@ export default function Hero() {
       <canvas ref={canvasRef} className="hero-particles" aria-hidden="true" />
       <div ref={innerRef} className="hero-inner hero-scene">
         <div className="hero-copy">
-          <p className="eyebrow">Bad Kissingen · Ob.&nbsp;Marktstraße&nbsp;7</p>
+          <p className="eyebrow">Berlin · Hauptstraße&nbsp;45</p>
           <h1>
             Frisch vom
             <br />
@@ -216,7 +216,7 @@ export default function Hero() {
             für dich zubereitet.
           </p>
           <div className="hero-cta">
-            <a className="btn btn-primary" href="tel:+499716992693">
+            <a className="btn btn-primary" href="tel:+493012345678">
               Jetzt bestellen
             </a>
             <a className="btn btn-ghost" href="#menu">
@@ -227,7 +227,7 @@ export default function Hero() {
             <span className="stars" aria-hidden="true">
               ★★★★★
             </span>
-            4,4 von 5 · 741 Google-Bewertungen
+            Frisch zubereitet · zum Mitnehmen oder Genießen vor Ort
           </p>
         </div>
         <figure ref={donerRef} className="hero-doner">

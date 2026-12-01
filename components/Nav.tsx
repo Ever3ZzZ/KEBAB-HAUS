@@ -31,7 +31,7 @@ export default function Nav() {
   return (
     <header className={`nav${solid ? " solid" : ""}`}>
       <a className="logo" href="#start">
-        KEBAP<b>HAUS</b>
+        SULTAN<b>KEBAP</b>
         <span className="dot">.</span>
       </a>
       <nav className="nav-links" aria-label="Hauptnavigation">
@@ -41,8 +41,8 @@ export default function Nav() {
           </a>
         ))}
       </nav>
-      <a className="nav-cta" href="tel:+499716992693">
-        0971 699 26 93
+      <a className="nav-cta" href="tel:+493012345678">
+        030 12345678
       </a>
     </header>
   )

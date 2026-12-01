@@ -1,10 +1,10 @@
-# Kebap Haus — Bad Kissingen
+# SULTAN KEBAP — Demo-Projekt
 
 Премиальный одностраничный сайт кебабной. Next.js 14 (App Router) + React 18 + TypeScript + TailwindCSS.
 
 ## Быстрый старт
 
-1. Открой папку `kebap-haus` в VS Code.
+1. Открой папку проекта в VS Code.
 2. В терминале VS Code выполни:
 
 ```bash
@@ -35,6 +35,6 @@ npm start
 
 ## Что проверить перед запуском в продакшен
 
-- **Часы работы** в секции Kontakt (`components/Contact.tsx`) — сейчас указано «Täglich bis 21:30 Uhr», уточни у клиента.
+- **Часы работы** в секции Kontakt (`components/Contact.tsx`) указаны как демонстрационные данные.
 - **Цены** в `lib/menu.ts` — сверь с актуальной картой.
 - Анимации уважают `prefers-reduced-motion`.

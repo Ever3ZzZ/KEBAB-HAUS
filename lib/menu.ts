@@ -64,8 +64,8 @@ export const menuItems: MenuItem[] = [
   { no: "38", name: "Salami \u2013 Schinken", desc: "Mit Salami und Schinken", price: "11,50\u00a0\u20ac", category: "Pizza", img: "/img/salami-schinken.jpg", alt: "Pizza Salami und Schinken" },
   { no: "39", name: "Salami \u2013 Schinken \u2013 Pilze", desc: "Mit Salami, Schinken und Pilzen", price: "11,50\u00a0\u20ac", category: "Pizza", img: "/img/salami-schinken-pilze.jpg", alt: "Pizza Salami, Schinken und Pilze" },
   { no: "40", name: "Salami \u2013 Peperoni", desc: "Mit Salami, Peperoni und Pilzen", price: "11,00\u00a0\u20ac", category: "Pizza", img: "/img/salami-peperoni.jpg", alt: "Pizza Salami und Peperoni" },
-  { no: "41", name: "Kebap Haus Pizza", desc: "Mit Drehspie\u00dffleisch", price: "11,00\u00a0\u20ac", category: "Pizza", img: "/img/kebap-haus-pizza.jpg", alt: "Kebap Haus Pizza mit Drehspie\u00dffleisch und Knoblauchso\u00dfe" },
-  { no: "42", name: "Prechtl Pizza", desc: "Mit Peperoni und Pilzen, scharf", price: "11,00\u00a0\u20ac", category: "Pizza", img: "/img/prechtl-pizza.jpg", alt: "Prechtl Pizza mit Peperoni und Pilzen" },
+  { no: "41", name: "Sultan Pizza", desc: "Mit Drehspie\u00dffleisch", price: "11,00\u00a0\u20ac", category: "Pizza", img: "/img/sultan-pizza.jpg", alt: "Sultan Pizza mit Drehspie\u00dffleisch und Knoblauchso\u00dfe" },
+  { no: "42", name: "Sultan Spezial", desc: "Mit Peperoni und Pilzen, scharf", price: "11,00\u00a0\u20ac", category: "Pizza", img: "/img/sultan-spezial.jpg", alt: "Sultan Spezial mit Peperoni und Pilzen" },
   { no: "43", name: "Drehspie\u00df Pizza", desc: "Mit Drehspie\u00dffleisch, Peperoniwurst, Weichk\u00e4se, Peperoni und Knoblauch-\u00d6l", price: "12,00\u00a0\u20ac", category: "Pizza", img: "/img/drehspiess-pizza.jpg", alt: "Drehspie\u00df Pizza mit Kr\u00e4uterso\u00dfe" },
   { no: "44", name: "Spezial", desc: "Mit Schinken, Salami, Peperoni, Pilzen und Paprika", price: "11,50\u00a0\u20ac", category: "Pizza", img: "/img/pizza-sauce.jpg", alt: "Pizza Spezial mit Gem\u00fcse und So\u00dfe" },
   { no: "45", name: "La Maggiore", desc: "Mit Salami und Peperoniwurst", price: "11,50\u00a0\u20ac", category: "Pizza" },
@@ -110,14 +110,8 @@ export type GalleryItem = {
 
 /** Slides f\u00fcr den Galerie-Slider. */
 export const galleryItems: GalleryItem[] = [
-  { img: "/img/doner-close.jpg", alt: "D\u00f6ner im Fladenbrot, frisch belegt", caption: "Frisch belegt" },
-  { img: "/img/pizza-garlic.jpg", alt: "Pizza mit Knoblauchso\u00dfe", caption: "Aus dem Steinofen" },
-  { img: "/img/teller-wuerzburger.jpg", alt: "Drehspie\u00df Teller mit Bier", caption: "Feierabend-Teller" },
-  { img: "/img/kitchen.jpg", alt: "Frische Zutaten an der Theke", caption: "T\u00e4glich frisches Gem\u00fcse" },
-  { img: "/img/doner-cabbage.jpg", alt: "D\u00f6ner mit Rotkohl und Weichk\u00e4se", caption: "Der Klassiker" },
-  { img: "/img/pizza-sauce.jpg", alt: "Pizza mit Tzatziki und Gem\u00fcse", caption: "Hausgemachte So\u00dfen" },
-  { img: "/img/teller-curry.jpg", alt: "Drehspie\u00df Teller mit Curry-Pommes", caption: "Curry-Pommes" },
-  { img: "/img/doner-orange.jpg", alt: "D\u00f6ner mit scharfer So\u00dfe", caption: "Mit scharfer So\u00dfe" },
-  { img: "/img/teller-beer.jpg", alt: "Drehspie\u00df Teller mit Salat", caption: "Immer frisch" },
-  { img: "/img/promo-fries.jpg", alt: "Pommes mit Drehspie\u00dffleisch und So\u00dfe", caption: "Loaded Fries" },
+  { img: "/img/promo-pita.jpg", alt: "KI-generierte Illustration eines D\u00f6ners im Fladenbrot", caption: "Der Klassiker" },
+  { img: "/img/promo-durum.jpg", alt: "KI-generierte Illustration einer D\u00fcr\u00fcm Rolle", caption: "Frisch gerollt" },
+  { img: "/img/promo-falafel.jpg", alt: "KI-generierte Illustration einer Falafel Rolle", caption: "Vegetarisch" },
+  { img: "/img/promo-pizza.jpg", alt: "KI-generierte Illustration einer Pizza", caption: "Aus dem Ofen" },
 ]

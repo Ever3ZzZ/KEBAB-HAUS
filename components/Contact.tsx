@@ -1,7 +1,7 @@
 import Reveal from "./Reveal"
 
 const MAPS_URL =
-  "https://maps.google.com/?q=Kebap+Haus,+Ob.+Marktstra%C3%9Fe+7,+97688+Bad+Kissingen"
+  "https://maps.google.com/?q=Hauptstra%C3%9Fe+45,+10115+Berlin"
 
 export default function Contact() {
   return (
@@ -21,8 +21,8 @@ export default function Contact() {
           </p>
         </Reveal>
         <Reveal className="contact-cta">
-          <a className="btn btn-primary" href="tel:+499716992693">
-            0971 699 26 93
+          <a className="btn btn-primary" href="tel:+493012345678">
+            030 12345678
           </a>
           <a className="btn btn-ghost" href={MAPS_URL} target="_blank" rel="noopener">
             Route planen
@@ -33,7 +33,7 @@ export default function Contact() {
             <div className="info">
               <span className="k">Adresse</span>
               <p>
-                Ob. Marktstraße 7<small>97688 Bad Kissingen</small>
+                Hauptstraße 45<small>10115 Berlin</small>
               </p>
             </div>
           </Reveal>
@@ -50,8 +50,8 @@ export default function Contact() {
             <div className="info">
               <span className="k">Bestellung</span>
               <p>
-                0971 699 26 93
-                <small>Abholung &amp; Verzehr vor Ort · 10–20 € pro Person</small>
+                030 12345678
+                <small>info@sultan-kebap-demo.de · Abholung &amp; Verzehr vor Ort</small>
               </p>
             </div>
           </Reveal>

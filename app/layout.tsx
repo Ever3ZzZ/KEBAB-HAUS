@@ -3,9 +3,9 @@ import type { ReactNode } from "react"
 import "./globals.css"
 
 export const metadata: Metadata = {
-  title: "Kebap Haus — Bad Kissingen · Frisch vom Drehspieß",
+  title: "SULTAN KEBAP — Berlin · Frisch vom Drehspieß",
   description:
-    "Kebap Haus Bad Kissingen — saftiges Drehspießfleisch, ofenfrisches Fladenbrot, hausgemachte Soßen und Pizza. Ob. Marktstraße 7 · Tel. 0971 6992693",
+    "SULTAN KEBAP Berlin — saftiges Drehspießfleisch, ofenfrisches Fladenbrot, hausgemachte Soßen und Pizza. Hauptstraße 45 · Tel. 030 12345678",
 }
 
 export const viewport: Viewport = {
